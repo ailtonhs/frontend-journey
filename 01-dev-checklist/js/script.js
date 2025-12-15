@@ -1,5 +1,21 @@
 //pegar todos os checkboxes
 const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+const progresso = document.getElementById("progresso");
+
+
+//função para atualizar progresso
+function atualizarProgresso() {
+    const total = checkboxes.length;
+    let marcados = 0;
+
+    checkboxes.forEach((checkbox) => {
+        if (checkbox.checked) {
+            marcados++;
+        }
+    });
+
+    progresso.textContent = `Progresso: ${marcados} de ${total}`;
+}
 
 //carregar estado salvo
 checkboxes.forEach((checkbox) => {
@@ -9,10 +25,14 @@ checkboxes.forEach((checkbox) => {
     }
 });
 
+//atualizar progresso ao carregar
+atualizarProgresso();
+
 
 //salvar quando clicar
 checkboxes.forEach((checkbox) => {
     checkbox.addEventListener("change", () => {
         localStorage.setItem(checkbox.id, checkbox.checked);
+        atualizarProgresso();
     });
 });
