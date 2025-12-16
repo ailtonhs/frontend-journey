@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checklist futebol</title>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <div class="container-page">
+        <h1>Checklist Futebol</h1>
+        <p>Checklist para acompanhar jogos e temporadas</p>
+        <p id="progresso">
+            Progresso: 0 de 0 concluídos
+        </p>
+
+
+        <h2>Pré-jogo</h2>
+        <ul>
+            <li>
+                <input type="checkbox" id="pre-escalacao" />
+                Conferir escalação
+            </li>
+
+            <li>
+                <input type="checkbox" id="pre-arbitragem" />
+                Conferir arbitragem
+            </li>
+
+            <li>
+                <input type="checkbox" id="pre-transmissao" />
+                Ve onde será a transmissão
+            </li>
+        </ul>
+
+        <h2>Durante o jogo</h2>
+        <ul>
+            <li>
+                <input type="checkbox" id="durante-gols" />
+                Acompanhar gols
+            </li>
+
+            <li>
+                <input type="checkbox" id="durante-cartoes" />
+                Cartões e faltas
+            </li>
+            <li>
+                <input type="checkbox" id="durante-substituicoes" />
+                Substituições
+            </li>
+        </ul>
+
+        <h2>Pós-jogo</h2>
+        <ul>
+            <li>
+                <input type="checkbox" id="pos-resultado" />
+                Conferir resultado final
+            </li>
+            <li>
+                <input type="checkbox" id="pos-estatisticas" />
+                Ver estatísticas da partida
+            </li>
+            <li>
+                <input type="checkbox" id="pos-proximos" />
+                Proximos jogos
+            </li>
+        </ul>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
